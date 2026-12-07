@@ -1,0 +1,255 @@
+{
+  "project": "大衍·易占",
+  "package_type": "data-only",
+  "workbook_version": "V6.8 整体复查版",
+  "export_date": "2026-12-07",
+  "source_workbook": "source/dayan_yizhan_v6_8_full_audit.xlsx",
+  "encoding": "UTF-8",
+  "sheets": {
+    "使用说明": {
+      "file": "data/01_使用说明.json",
+      "record_count": 15,
+      "column_count": 4
+    },
+    "01_六十四卦": {
+      "file": "data/02_01_六十四卦.json",
+      "record_count": 64,
+      "column_count": 21
+    },
+    "02_经文传文": {
+      "file": "data/03_02_经文传文.json",
+      "record_count": 964,
+      "column_count": 15
+    },
+    "03_王弼注": {
+      "file": "data/04_03_王弼注.json",
+      "record_count": 962,
+      "column_count": 13
+    },
+    "04_孔颖达疏": {
+      "file": "data/05_04_孔颖达疏.json",
+      "record_count": 962,
+      "column_count": 13
+    },
+    "05_白话解析": {
+      "file": "data/06_05_白话解析.json",
+      "record_count": 964,
+      "column_count": 12
+    },
+    "06_来源校勘": {
+      "file": "data/07_06_来源校勘.json",
+      "record_count": 63,
+      "column_count": 17
+    },
+    "07_录入进度": {
+      "file": "data/08_07_录入进度.json",
+      "record_count": 64,
+      "column_count": 20
+    },
+    "_选项": {
+      "file": "data/09__选项.json",
+      "record_count": 5,
+      "column_count": 3
+    },
+    "08_校核审查": {
+      "file": "data/10_08_校核审查.json",
+      "record_count": 31,
+      "column_count": 6
+    },
+    "09_多语言解析": {
+      "file": "data/11_09_多语言解析.json",
+      "record_count": 964,
+      "column_count": 21
+    },
+    "10_界面术语": {
+      "file": "data/12_10_界面术语.json",
+      "record_count": 25,
+      "column_count": 8
+    },
+    "11_语言配置": {
+      "file": "data/13_11_语言配置.json",
+      "record_count": 7,
+      "column_count": 10
+    },
+    "12_翻译校审": {
+      "file": "data/14_12_翻译校审.json",
+      "record_count": 3856,
+      "column_count": 13
+    },
+    "03_韩康伯注": {
+      "file": "data/15_03_韩康伯注.json",
+      "record_count": 6,
+      "column_count": 11
+    },
+    "13_本轮进度": {
+      "file": "data/16_13_本轮进度.json",
+      "record_count": 19,
+      "column_count": 5
+    },
+    "14_六十四卦原文来源索引": {
+      "file": "data/17_14_六十四卦原文来源索引.json",
+      "record_count": 71,
+      "column_count": 7
+    },
+    "15_第一批录入复核": {
+      "file": "data/18_15_第一批录入复核.json",
+      "record_count": 13,
+      "column_count": 3
+    },
+    "16_注疏义理整理": {
+      "file": "data/19_16_注疏义理整理.json",
+      "record_count": 128,
+      "column_count": 9
+    },
+    "17_第一批补充说明": {
+      "file": "data/20_17_第一批补充说明.json",
+      "record_count": 9,
+      "column_count": 2
+    },
+    "18_第二批录入复核": {
+      "file": "data/21_18_第二批录入复核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "19_第三批录入复核": {
+      "file": "data/22_19_第三批录入复核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "20_第四批录入复核": {
+      "file": "data/23_20_第四批录入复核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "21_第五批錄入复核": {
+      "file": "data/24_21_第五批錄入复核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "22_第六批錄入復核": {
+      "file": "data/25_22_第六批錄入復核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "23_第七批錄入復核": {
+      "file": "data/26_23_第七批錄入復核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "24_第八批錄入復核": {
+      "file": "data/27_24_第八批錄入復核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "25_全库复核记录": {
+      "file": "data/28_25_全库复核记录.json",
+      "record_count": 25,
+      "column_count": 4
+    },
+    "26_第九批注疏录入复核": {
+      "file": "data/29_26_第九批注疏录入复核.json",
+      "record_count": 3,
+      "column_count": 6
+    },
+    "27_第二批注疏录入复核": {
+      "file": "data/30_27_第二批注疏录入复核.json",
+      "record_count": 10,
+      "column_count": 2
+    },
+    "28_第三批录入复核": {
+      "file": "data/31_28_第三批录入复核.json",
+      "record_count": 9,
+      "column_count": 2
+    },
+    "29_第三批续录复核": {
+      "file": "data/32_29_第三批续录复核.json",
+      "record_count": 9,
+      "column_count": 2
+    },
+    "30_第四批首卦屯錄入復核": {
+      "file": "data/33_30_第四批首卦屯錄入復核.json",
+      "record_count": 10,
+      "column_count": 2
+    },
+    "31_第四批蒙卦錄入復核": {
+      "file": "data/34_31_第四批蒙卦錄入復核.json",
+      "record_count": 11,
+      "column_count": 2
+    },
+    "32_第四批需卦錄入復核": {
+      "file": "data/35_32_第四批需卦錄入復核.json",
+      "record_count": 12,
+      "column_count": 3
+    },
+    "33_第四批訟卦錄入復核": {
+      "file": "data/36_33_第四批訟卦錄入復核.json",
+      "record_count": 13,
+      "column_count": 3
+    },
+    "34_第四批師卦錄入復核": {
+      "file": "data/37_34_第四批師卦錄入復核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "35_第四批比卦錄入復核": {
+      "file": "data/38_35_第四批比卦錄入復核.json",
+      "record_count": 10,
+      "column_count": 3
+    },
+    "36_第四批小畜卦錄入復核": {
+      "file": "data/39_36_第四批小畜卦錄入復核.json",
+      "record_count": 11,
+      "column_count": 3
+    },
+    "37_第五批履泰否卦錄入復核": {
+      "file": "data/40_37_第五批履泰否卦錄入復核.json",
+      "record_count": 7,
+      "column_count": 7
+    },
+    "38_第六批同人大有謙錄入復核": {
+      "file": "data/41_38_第六批同人大有謙錄入復核.json",
+      "record_count": 7,
+      "column_count": 7
+    },
+    "39_第七批豫隨蠱錄入復核": {
+      "file": "data/42_39_第七批豫隨蠱錄入復核.json",
+      "record_count": 6,
+      "column_count": 10
+    },
+    "40_第九批贲剝復錄入復核": {
+      "file": "data/43_40_第九批贲剝復錄入復核.json",
+      "record_count": 6,
+      "column_count": 10
+    },
+    "41_第十批無妄大畜頤錄入復核": {
+      "file": "data/44_41_第十批無妄大畜頤錄入復核.json",
+      "record_count": 6,
+      "column_count": 10
+    },
+    "42_整体复查报告": {
+      "file": "data/45_42_整体复查报告.json",
+      "record_count": 22,
+      "column_count": 3
+    }
+  },
+  "important_notes": [
+    "本包是独立资料包，不包含网页程序。",
+    "网页目前尚未接入本包JSON；上传到GitHub不会自动让网页读取资料，仍需后续修改网页读取路径。",
+    "经文传文共964条，已初录但仍待指定版本逐字校勘；不能视为宋本定本。",
+    "王弼注、韩康伯注、孔颖达疏存在大量空缺；空值保留，不补造。",
+    "白话解析为现代解释初稿，待人工复核；四语言解析待人工语言审校。",
+    "翻译校审表中任务状态待审校；请勿将初稿当作已审定译文。",
+    "JSON为工作簿当前单元格值导出；原始Excel一并保留，以保存完整表格结构、格式与公式。"
+  ],
+  "sheet_count": 45,
+  "key_tables": {
+    "01_六十四卦": 64,
+    "02_经文传文": 964,
+    "03_王弼注": 962,
+    "03_韩康伯注": 6,
+    "04_孔颖达疏": 962,
+    "05_白话解析": 964,
+    "09_多语言解析": 964,
+    "12_翻译校审": 3856
+  }
+}
